@@ -155,6 +155,12 @@ create policy yonet on public.ogrenciler for all using (ben_egitmen()) with chec
 create policy yonet on public.dersler for all using (ben_egitmen()) with check (ben_egitmen());
 create policy yonet on public.yoklama for all using (ben_egitmen()) with check (ben_egitmen());
 
+-- Uygulamanın tablolara erişim izni (satır kuralları yukarıda)
+grant usage on schema public to anon, authenticated;
+grant select on public.birimler, public.ilceler to anon;
+grant select, insert, update, delete on all tables in schema public to authenticated;
+grant usage, select on all sequences in schema public to authenticated;
+
 alter publication supabase_realtime add table public.faaliyetler, public.profiller, public.birimler, public.faaliyet_butce_kalemleri;
 
 insert into public.birimler (ad, kategori, sira) values

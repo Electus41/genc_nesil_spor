@@ -304,7 +304,7 @@ class _PdfScreenState extends State<PdfScreen> {
     return ElevatedButton.icon(
       style: ElevatedButton.styleFrom(
         backgroundColor: AppColors.card,
-        foregroundColor: Colors.white,
+        foregroundColor: AppColors.yazi,
         padding: const EdgeInsets.symmetric(vertical: 18, horizontal: 16),
         alignment: Alignment.centerLeft,
         shape: RoundedRectangleBorder(

@@ -121,7 +121,7 @@ class _AcademyCalendarScreenState extends State<AcademyCalendarScreen> {
         actions: [
           DropdownButton<int>(
             value: _yil,
-            dropdownColor: AppColors.card,
+            dropdownColor: AppColors.accent,
             style: const TextStyle(
                 color: Colors.white, fontWeight: FontWeight.bold),
             underline: const SizedBox(),

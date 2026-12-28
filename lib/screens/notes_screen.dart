@@ -802,7 +802,7 @@ class _NotEkleDuzenleEkraniState extends State<NotEkleDuzenleEkrani> {
                       width: 16,
                       height: 16,
                       child: CircularProgressIndicator(
-                          strokeWidth: 2, color: Colors.white))
+                          strokeWidth: 2, color: AppColors.accent))
                   : const Icon(Icons.check, size: 18),
               label: const Text('Kaydet',
                   style: TextStyle(fontWeight: FontWeight.bold)),
